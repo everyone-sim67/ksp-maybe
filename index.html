@@ -1484,5 +1484,36 @@ Promise.all([dbGet("state"), dbGet("labels")]).then(function (res) {
 });
 })();
 </script>
+<script>
+/* Cheats menu key: F12 is unreachable on many keyboards, so Ctrl+Alt+C synthesises it. */
+(function () {
+  function fire(el, type) {
+    var ev;
+    try {
+      ev = new KeyboardEvent(type, { key: "F12", code: "F12", bubbles: true, cancelable: true });
+    } catch (e) {
+      ev = document.createEvent("Event");
+      ev.initEvent(type, true, true);
+    }
+    try {
+      Object.defineProperty(ev, "keyCode", { get: function () { return 123; } });
+      Object.defineProperty(ev, "which", { get: function () { return 123; } });
+      Object.defineProperty(ev, "charCode", { get: function () { return 0; } });
+    } catch (e) {}
+    try { el.dispatchEvent(ev); } catch (e) {}
+  }
+  window.addEventListener("keydown", function (e) {
+    if (!e.ctrlKey || !e.altKey || e.shiftKey) return;
+    if ((e.key || "").toLowerCase() !== "c") return;
+    e.preventDefault();
+    var t = [document.querySelector("#unityContainer canvas"), document, window];
+    for (var i = 0; i < t.length; i++) {
+      if (!t[i]) continue;
+      fire(t[i], "keydown");
+      fire(t[i], "keyup");
+    }
+  }, true);
+})();
+</script>
 </body>
 </html>
