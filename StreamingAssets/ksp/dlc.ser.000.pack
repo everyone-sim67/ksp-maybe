@@ -98657,7 +98657,7 @@ _BurnColor      €?  €?  €?  €?_UnderwaterFogFactor             blade_diffus
 	TechRequired = actuators
 	entryCost = 2500
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320017 // #autoLOC_8320017 = G-11 Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -98722,7 +98722,7 @@ _BurnColor      €?  €?  €?  €?_UnderwaterFogFactor             blade_diffus
 	TechRequired = actuators
 	entryCost = 3600
 	cost = 360
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title =	#autoLOC_8320020	//#autoLOC_8320020 = G-12L Alligator Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -98798,7 +98798,7 @@ _BurnColor      €?  €?  €?  €?_UnderwaterFogFactor             blade_diffus
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 50
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320016  			//#autoLOC_8320016 = G-00 Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -98865,7 +98865,7 @@ PART
 	TechRequired = actuators
 	entryCost = 4000
 	cost = 480
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320023		//#autoLOC_8320023 = G-32W Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -98950,7 +98950,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 2100
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320014	//#autoLOC_8320014 = G-01L Alligator Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -99026,7 +99026,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 2500
 	cost = 300
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320053		//#autoLOC_8320053 = 3P6 Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -99112,7 +99112,7 @@ PART
 	TechRequired = actuators
 	entryCost = 4500
 	cost = 500
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320059		//#autoLOC_8320059 = 3PT Telescoping Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -99365,7 +99365,7 @@ PART
 	TechRequired = advLanding
 	entryCost = 1400
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320035		//#autoLOC_8320035 = EM-16 Light Duty Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -99430,7 +99430,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 50
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320050		//#autoLOC_8320050 = 1P2 Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -99683,7 +99683,7 @@ PART
 	TechRequired = fieldScience
 	entryCost = 4000
 	cost = 150
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012037		//#autoLOC_6012037 = EM-32S Standard Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -99916,7 +99916,7 @@ PART
 	TechRequired = advLanding
 	entryCost = 1400
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012036		//#autoLOC_6012036 = EM-16S Light Duty Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -100149,7 +100149,7 @@ PART
 	TechRequired = fieldScience
 	entryCost = 4000
 	cost = 150
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320038		//#autoLOC_8320038 = EM-32 Standard Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -100382,7 +100382,7 @@ PART
 	TechRequired = advancedMotors
 	entryCost = 8200
 	cost = 600
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320041		//#autoLOC_8320041 = EM-64 Heavy Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -100448,7 +100448,7 @@ PART
 	TechRequired = actuators
 	entryCost = 2200
 	cost = 100
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320056		//#autoLOC_8320056 = 1P4 Telescoping Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -100708,7 +100708,7 @@ PART
 	TechRequired = aerodynamicSystems
 	entryCost = 1200
 	cost = 200
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8002402	//#autoLOC_8002402 = R121 Turboshaft Engine
 	manufacturer = #autoLOC_501662 //#autoLOC_501662 = C7 Aerospace Division
@@ -100961,7 +100961,7 @@ PART
 	TechRequired = advAerodynamics
 	entryCost = 5000
 	cost = 550
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8002404	//#autoLOC_8002404 = R7000 Turboshaft Engine
 	manufacturer = #autoLOC_501662 //#autoLOC_501662 = C7 Aerospace Division
@@ -101067,7 +101067,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320026  //#autoLOC_8320026 = Rotation Servo M-06
 	manufacturer =  #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -101301,7 +101301,7 @@ PART
 	TechRequired = advancedMotors
 	entryCost = 8200
 	cost = 600
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012038		//#autoLOC_6012038 = EM-64S Heavy Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -101401,7 +101401,7 @@ PART
 	TechRequired = actuators
 	entryCost = 3500
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320029		//#autoLOC_8320029 = Rotation Servo M-12
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -101501,7 +101501,7 @@ PART
 	TechRequired = actuators
 	entryCost = 2500
 	cost = 100
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320031		//#autoLOC_8320031 = Rotation Servo F-12
 	manufacturer =	#autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -101600,7 +101600,7 @@ PART
 	TechRequired = actuators
 	entryCost = 6400
 	cost = 500
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320032		//#autoLOC_8320032 = Rotation Servo M-25
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -153713,7 +153713,7 @@ rk÷~.`Ur6¦t,ø2(Ÿ)@ÜÆ±ªMû cSUÕi.€t<|2Nø‰yº ½.u¬»Çæ¡:-(ÒOvYŠ
 	TechRequired = advElectrics
 	entryCost = 8000
 	cost = 1000
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8003279 // #autoLOC_8003279 = KAL-1000 Controller
 	manufacturer = #autoLOC_501651 //#autoLOC_501651 = Moving Parts Experts Group
@@ -214185,12 +214185,3 @@ STORY_DEF
         ROCScienceRetrieval = #autoLOC_8004423 //#autoLOC_8004423 = Youâ€™ll need to have someone pick one up and bring it here.
     }
 }
-UnityFS    5.x.x 2022.3.62f1          A   [   C                ²  t    A    ğ CAB-489a3d6bb5d346a3c9b2df79046d126c ]     `O1Ñg"Â^{JKşi»‰‡Uì‘»Ô™Ÿ£ŞtS°†ÕîÖ¢ßPmŒ"ë¡Ø½şÚ¤«fõ4şüUTÓiÇô)wnT+Æ‹ü·OîÈ_dòyvÑÊ*ç•Ås4Æ_ÿXş
-E³”¿Ëv§iw˜>)Õºş¶«È
-PlÈíI£º§ænO@5
-XğşzzwzHv êiv£gF6şB
-ımö¶k.ƒ¿ÉÈ"í^”D8Eß£3.o3ÎSíé¯4W;-ËKäb®´ø'8¢×ç-\%”}FxÒ‹xÆô2¼^W©›qA~ú¡@}ÊmN{ñæøìnõ‡ùbQyÄr®^ƒëšÏğ¥³(EH··oáÚØ.?c±‡ù„ˆLë(^uN”ê9zjCœ› Ïšø:Ï¤rlaùO¿ÎWpªœ©Ízò¬gŞ ½Pêu2”„‚ÔM”5¦®¹ÀKS,hy˜t3YvıÚ"-!ôç<j†0§ôËEovTWºlkmË~­Å)ÏpøÔ\ÙÔ?vZ¡y˜âÖB:MÂ¬†bU wJÃ0·bGw+åNÇy ?İ¼K?­¸ÚÊù]Kå´~GLå2º”}NI–ªÉİäS½@©Ï(¡Œ†…‹>§‘
-)kUĞJN¶”Ó8fÂU£¥ƒLçP+bKZfÉû¦ªâ6?< AˆŠáå(TËM«Ğfê€!8œn%<¼èW^hûPı¥ ÖŸÊ6—ôZC/©°äQ½JÓ>åœ˜º=K¾y‹‰åÔÜ–ëô+Ñ¸ØĞi*ZÅ<úòe®–__Æ¥d§ßx»å±”ıßo@ê¢“´USªı«%°¼…Lö¿HPPÌGÒ8YC,û&ƒZ×Ñ±õL¸ß0xG×„cDEú…Ë¿]·¶¦Ù"Â¸‘HÔú°¹R7ÜßîA‡Æ£‹«SQ|5 L	6X„ñàÚ3—Ğ3>şc7 •ÇlBnaƒãæaÑ"`(	aç2‹ê½}VÃZ¦NÁ†÷:o¸_õÆ•T/B5?,yİsğàÍ£*Uiª5ÜU±Ï ŠQûÿbk8—=€-Ù¢¹«	ˆN©TÁœÕ¾táA™™_šË'i¼<è•räöâE~Ê“-”xhêüF4÷ã’ÒzR+Rmèl‰9pƒz>šà×*´Ü:ˆ$¦èÅ…’„}•AØšiöõû¨ğ`Ànˆi¤öI* zÆ ]·T’RhÒö %Â|¦môµyIEoTT¨¢A2+Gâ(“‰íÿÆ²n#Ë$Ğ¥¥> (1œ™A¤wYm,iïªc$3g(ì[ŸGˆv‰ å‰lõœ0 Ù€¬ès”·f$áÖbòÀºÉ+ãÃ¢UpO?a%‹Z§Š’
-UúáZän1ÚÀRnÏˆ¬/±Î}ˆ~ò»‚&jcºY}0ŠvƒP  Ø$;ÉÃê§O ×ñ[+709pU	]26¯¼kÆîÃÿ¹¥Xsã’7öbÛ²3ƒ;
-U4F+ë2ˆ^H½ßKázÒ¾qÙü–’	<k½˜ÂÅû~¤2[®2šk
-ÓHZ+fswåÁK”O¨*mğp¢¹¡në˜ÿ¾˜/ƒxám›R{C«Ëe’YgÏÛIT*¬T0+Ö‘‡Â:SÂÒ¡†ëÒl÷ÕÖI®Öx¦ ¨UØ|æ\*ƒA,4_ÇëøuŸ‘¬\æwá{"½WŞ$EŠ:¡Ü¿£/ÜírN§¯Ó_Fzò8ú@Ç¹;˜d$ıõ}¶ìì…£dÏÿÖ„‘tLôåßïæKZ„ 7¸¤3±q„ï$Á›6®e/TfŠc)z;ÓµÉÚÉ@—ıGç»&Ck¼ÿ³m¯/iPô úÀò\OòB~M*İ`7Ál §à{$w(q€…d››P8eü&ëå€Sï¼£Š`¿Î"Ü	Ğ£ÏÑÁûFN†
