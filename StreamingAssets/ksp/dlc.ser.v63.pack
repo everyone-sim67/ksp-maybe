@@ -77906,7 +77906,7 @@ _BurnColor      €?  €?  €?  €?_UnderwaterFogFactor             Rotor_03_dif
 	TechRequired = advElectrics
 	entryCost = 8000
 	cost = 1000
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8003279 // #autoLOC_8003279 = KAL-1000 Controller
 	manufacturer = #autoLOC_501651 //#autoLOC_501651 = Moving Parts Experts Group
@@ -78807,7 +78807,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = aerodynamicSystems
 	entryCost = 1200
 	cost = 200
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8002402	//#autoLOC_8002402 = R121 Turboshaft Engine
 	manufacturer = #autoLOC_501662 //#autoLOC_501662 = C7 Aerospace Division
@@ -79133,7 +79133,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = advAerodynamics
 	entryCost = 5000
 	cost = 550
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8002404	//#autoLOC_8002404 = R7000 Turboshaft Engine
 	manufacturer = #autoLOC_501662 //#autoLOC_501662 = C7 Aerospace Division
@@ -79235,7 +79235,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = actuators
 	entryCost = 2500
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320017 // #autoLOC_8320017 = G-11 Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -79349,7 +79349,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 50
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320016  			//#autoLOC_8320016 = G-00 Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -79465,7 +79465,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = actuators
 	entryCost = 3600
 	cost = 360
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title =	#autoLOC_8320020	//#autoLOC_8320020 = G-12L Alligator Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -79596,7 +79596,7 @@ Cê2yKËíynÅ%‹’B¸Õ0“etW´”²)NÓIjê¾ïy3…÷™O¹ÒÂRGF ëÍÄ*ËAKêœ7:BàÀÑ¨Up›<ÚBl
 	TechRequired = advConstruction
 	entryCost = 2100
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320014	//#autoLOC_8320014 = G-01L Alligator Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -79726,7 +79726,7 @@ PART
 	TechRequired = actuators
 	entryCost = 4000
 	cost = 480
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320023		//#autoLOC_8320023 = G-32W Hinge
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -79866,7 +79866,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 2500
 	cost = 300
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320053		//#autoLOC_8320053 = 3P6 Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -80000,7 +80000,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 50
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320050		//#autoLOC_8320050 = 1P2 Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -80133,7 +80133,7 @@ PART
 	TechRequired = actuators
 	entryCost = 4500
 	cost = 500
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320059		//#autoLOC_8320059 = 3PT Telescoping Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -80267,7 +80267,7 @@ PART
 	TechRequired = actuators
 	entryCost = 2200
 	cost = 100
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320056		//#autoLOC_8320056 = 1P4 Telescoping Hydraulic Cylinder
 	manufacturer = #autoLOC_501651		//#autoLOC_501651 = Moving Parts Experts Group
@@ -80436,7 +80436,7 @@ PART
 	TechRequired = advConstruction
 	entryCost = 1000
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320026  //#autoLOC_8320026 = Rotation Servo M-06
 	manufacturer =  #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -80586,7 +80586,7 @@ PART
 	TechRequired = actuators
 	entryCost = 2500
 	cost = 100
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320031		//#autoLOC_8320031 = Rotation Servo F-12
 	manufacturer =	#autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -80734,7 +80734,7 @@ PART
 	TechRequired = actuators
 	entryCost = 3500
 	cost = 120
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320029		//#autoLOC_8320029 = Rotation Servo M-12
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -80882,7 +80882,7 @@ PART
 	TechRequired = actuators
 	entryCost = 6400
 	cost = 500
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320032		//#autoLOC_8320032 = Rotation Servo M-25
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -81206,7 +81206,7 @@ PART
 	TechRequired = advLanding
 	entryCost = 1400
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320035		//#autoLOC_8320035 = EM-16 Light Duty Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -81528,7 +81528,7 @@ PART
 	TechRequired = advLanding
 	entryCost = 1400
 	cost = 60
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012036		//#autoLOC_6012036 = EM-16S Light Duty Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -81851,7 +81851,7 @@ PART
 	TechRequired = fieldScience
 	entryCost = 4000
 	cost = 150
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320038		//#autoLOC_8320038 = EM-32 Standard Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -82173,7 +82173,7 @@ PART
 	TechRequired = fieldScience
 	entryCost = 4000
 	cost = 150
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012037		//#autoLOC_6012037 = EM-32S Standard Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -82496,7 +82496,7 @@ PART
 	TechRequired = advancedMotors
 	entryCost = 8200
 	cost = 600
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_8320041		//#autoLOC_8320041 = EM-64 Heavy Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
@@ -82819,7 +82819,7 @@ PART
 	TechRequired = advancedMotors
 	entryCost = 8200
 	cost = 600
-	category = Robotics
+	category = Utility
 	subcategory = 0
 	title = #autoLOC_6012038		//#autoLOC_6012038 = EM-64S Heavy Rotor
 	manufacturer = #autoLOC_501649		//#autoLOC_501649 = Kerbal Motion LLC
