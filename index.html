@@ -1515,5 +1515,28 @@ Promise.all([dbGet("state"), dbGet("labels")]).then(function (res) {
   }, true);
 })();
 </script>
+<script>
+/* Warm the HTTP cache with the game data packs while the engine boots, so the
+   loader does not have to wait on them. Purely additive: failures are ignored. */
+(function () {
+  function warm() {
+    try {
+      fetch("StreamingAssets/ksp/core.manifest.json", { cache: "force-cache" })
+        .then(function (r) { return r.json(); })
+        .then(function (m) {
+          var parts = (m && m.parts) || [];
+          parts.forEach(function (name) {
+            fetch("StreamingAssets/ksp/" + name, { cache: "force-cache" })
+              .then(function (r) { return r.arrayBuffer(); })
+              .catch(function () {});
+          });
+        })
+        .catch(function () {});
+    } catch (e) {}
+  }
+  if (document.readyState === "complete") setTimeout(warm, 0);
+  else window.addEventListener("load", function () { setTimeout(warm, 0); });
+})();
+</script>
 </body>
 </html>
