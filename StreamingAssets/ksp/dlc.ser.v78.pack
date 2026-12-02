@@ -35948,45 +35948,7 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 	tags = #autoLOC_8320022 //#autoLOC_8320022 = robot actuator hinge
 
 	MODULE
-	{
-		name = ModuleRoboticServoHinge
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		servoSrfMeshNames = COL2
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -90, 90
-		softMinMaxAngles = -90, 90
-		targetAngle = 0
-		maxMotorOutput = 200
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0003
-		motorizedCostPerDriveUnit = 0.75
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		mainAxis = X
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -36024,6 +35986,15 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 	{
 		name = ModuleCargoPart
 		packedVolume = 250
+	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 90
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
 	}
 }
 ÔªøPART
@@ -36064,47 +36035,7 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 	tags = #autoLOC_8320022 //#autoLOC_8320022 = robot actuator hinge
 
 	MODULE
-	{
-		name = ModuleRoboticServoHinge
-		servoCoMOffset = -0.937497, -0.1, 0
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		servoSrfMeshNames = TopCol
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = 0, 180
-		softMinMaxAngles = 0, 180
-		targetAngle = 90
-		maxMotorOutput = 800
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		modelInitialAngle = 90
-		motorizedMassPerKN = 0.0004
-		motorizedCostPerDriveUnit = 0.5
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		useMultipleDragCubes = true
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 
 	DRAG_CUBE
 	{
@@ -36156,6 +36087,15 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 		name = ModuleCargoPart
 		packedVolume = 500
 	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 90
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
+	}
 }
 ÔªøPART
 {
@@ -36194,45 +36134,7 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 	tags = #autoLOC_8320022 //#autoLOC_8320022 = robot actuator hinge
 
 	MODULE
-	{
-		name = ModuleRoboticServoHinge
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		servoSrfMeshNames = COL2
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -90, 90
-		softMinMaxAngles = -90, 90
-		targetAngle = 0
-		maxMotorOutput = 50
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0002
-		motorizedCostPerDriveUnit = 1
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		mainAxis = X
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -36272,6 +36174,15 @@ _BurnColor      Ä?  Ä?  Ä?  Ä?_UnderwaterFogFactor             blade_diffus
 		stackableQuantity = 3
 		packedVolume = 15
 	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 90
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
+	}
 }
 PART
 {
@@ -36310,47 +36221,7 @@ PART
 	tags = #autoLOC_8320022 //#autoLOC_8320022 = robot actuator hinge
 
 	MODULE
-	{
-		name = ModuleRoboticServoHinge
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		servoSrfMeshNames = TopCol
-		servoCoMOffset = -0.569934, -0.05, 0
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = 0, 180
-		softMinMaxAngles = 0, 180
-		targetAngle = 90
-		maxMotorOutput = 1200
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		modelInitialAngle = 90
-		motorizedMassPerKN = 0.0004
-		motorizedCostPerDriveUnit = 0.5
-		connectedMassScale = 1
-		efficiency = 0.75		
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		useMultipleDragCubes = true
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = FXModuleLookAtConstraint
@@ -36411,6 +36282,15 @@ PART
 		stackableQuantity = 1
 		packedVolume = -1
 	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 90
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
+	}
 }
 ÔªøPART
 {
@@ -36449,47 +36329,7 @@ PART
 	tags = #autoLOC_8320022 //#autoLOC_8320022 = robot actuator hinge
 
 	MODULE
-	{
-		name = ModuleRoboticServoHinge
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		servoSrfMeshNames = TopCol
-		servoCoMOffset = -0.468749, -0.05, 0
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = 0, 180
-		softMinMaxAngles = 0, 180
-		targetAngle = 90
-		maxMotorOutput = 200
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		modelInitialAngle = 90
-		motorizedMassPerKN = 0.0003
-		motorizedCostPerDriveUnit = 0.75
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		useMultipleDragCubes = true
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	
 	DRAG_CUBE
 	{
@@ -36541,6 +36381,15 @@ PART
 		name = ModuleCargoPart
 		packedVolume = 60
 	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 90
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
+	}
 }
 PART
 {
@@ -36585,44 +36434,7 @@ PART
 		cube = 100, 1.58,0.7805,0.3847, 1.58,0.7805,0.3847, 0.3813,0.998,1.911, 0.3813,0.999,0.09245, 1.638,0.7677,0.3717, 1.638,0.7678,0.3717, -0.0002191,1.018,2.98E-08, 0.6176,3.729,0.6171
 	}
 	MODULE
-	{
-		name = ModuleRoboticServoPiston
-		servoTransformName = TopJoint
-		servoSrfMeshNames = capTransform
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		traverseVelocityLimits = 0.05, 5
-		hardMinMaxLimits = 0,1.6
-		softMinMaxExtension = 0,1.6
-		mainAxis = Y
-		servoMass = 0.25
-		maxMotorOutput = 800
-		positionSpringMutliplier = 100
-		positionDampingMutliplier = 20
-		motorizedMassPerKN = 0.0004
-		motorizedCostPerDriveUnit = 0.5
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.05
-		referenceConsumptionVelocity = 5
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -36719,45 +36531,7 @@ PART
 		cube = 100, 3.232,0.7349,0.382, 3.232,0.7349,0.382, 0.3911,0.9961,3.536, 0.3911,0.9971,0.08485, 3.232,0.7563,0.3753, 3.232,0.7561,0.3753, -0.000222,2.618,5.066E-07, 0.6254,7.013,0.625
 	}
 	MODULE
-	{
-		name = ModuleRoboticServoPiston
-		servoTransformName = TopJoint
-		servoSrfMeshNames = capTransform
-		baseTransformName = BottomJoint
-		slaveTransformNames = Sleave0, Sleave1
-		servoAttachNodes = top
-		traverseVelocityLimits = 0.1, 10
-		hardMinMaxLimits = 0, 4.8
-		softMinMaxExtension = 0, 4.8
-		mainAxis = Y
-		servoMass = 0.25
-		maxMotorOutput = 800
-		positionSpringMutliplier = 100
-		positionDampingMutliplier = 20
-		motorizedMassPerKN = 0.00045
-		motorizedCostPerDriveUnit = 0.5
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.1
-		referenceConsumptionVelocity = 10
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -37056,44 +36830,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 20
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		rpmLimit = 460
-		motorizedMassPerKN = 0.002
-		motorizedCostPerDriveUnit = 6
-		brakeTorque = 60
-		rotorSpoolTime = 150
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -37175,44 +36912,7 @@ PART
 		cube = 100, 0.2712,0.7729,0.1842, 0.2712,0.7729,0.1842, 0.04346,0.9961,1.004, 0.04346,0.9971,0.09716, 0.282,0.7594,0.1905, 0.282,0.7593,0.1921, -7.395E-05,0.5116,4.47E-08, 0.2085,1.865,0.2083
 	}
 	MODULE
-	{
-		name = ModuleRoboticServoPiston
-		servoTransformName = TopJoint
-		servoSrfMeshNames = capTransform
-		baseTransformName = BottomJoint
-		servoAttachNodes = top
-		traverseVelocityLimits = 0.01, 1
-		hardMinMaxLimits = 0,0.8
-		softMinMaxExtension = 0,0.8
-		mainAxis = Y
-		servoMass = 0.25
-		maxMotorOutput = 100
-		positionSpringMutliplier = 100
-		positionDampingMutliplier = 20
-		motorizedMassPerKN = 0.0002
-		motorizedCostPerDriveUnit = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.01
-		referenceConsumptionVelocity = 1
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -37511,45 +37211,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 70
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		motorizedMassPerKN = 0.003
-		motorizedCostPerDriveUnit = 5
-		brakeTorque = 210
-		rpmLimit = 460
-		rotorSpoolTime = 150
-		rotorTorqueCurve = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -37834,45 +37496,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 20
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		motorizedMassPerKN = 0.002
-		motorizedCostPerDriveUnit = 6
-		brakeTorque = 60
-		rpmLimit = 460
-		rotorSpoolTime = 150
-		rotorTorqueCurve = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -38157,44 +37781,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 70
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		rpmLimit = 460
-		motorizedMassPerKN = 0.003
-		motorizedCostPerDriveUnit = 5
-		brakeTorque = 210
-		rotorSpoolTime = 150
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -38479,44 +38066,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 400
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		rpmLimit = 460		
-		motorizedMassPerKN = 0.004
-		motorizedCostPerDriveUnit = 4
-		brakeTorque = 1200
-		rotorSpoolTime = 150
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -38599,45 +38149,7 @@ PART
 		cube = 100, 0.5382,0.741,0.1767, 0.5382,0.741,0.1767, 0.04395,0.9961,1.817, 0.04395,0.9971,0.1017, 0.5382,0.7706,0.1847, 0.5382,0.7705,0.1847, -7.4E-05,1.309,0, 0.2096,3.506,0.2095
 	}
 	MODULE
-	{
-		name = ModuleRoboticServoPiston
-		servoTransformName = TopJoint
-		servoSrfMeshNames = capTransform
-		baseTransformName = BottomJoint
-		slaveTransformNames = Sleave0, Sleave1
-		servoAttachNodes = top
-		traverseVelocityLimits = 0.02, 2
-		hardMinMaxLimits = 0, 2.4
-		softMinMaxExtension = 0, 2.4
-		mainAxis = Y
-		servoMass = 0.25
-		maxMotorOutput = 100
-		positionSpringMutliplier = 100
-		positionDampingMutliplier = 20
-		motorizedMassPerKN = 0.00045
-		motorizedCostPerDriveUnit = 0.5
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 2
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -38943,39 +38455,7 @@ PART
 	tags = #autoLOC_8002406	//#autoLOC_8002406 = robot actuator motor LF
 	
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8,N9_1
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 150
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		motorizedMassPerKN = 0.004
-		motorizedCostPerDriveUnit = 2
-		brakeTorque = 450
-		rpmLimit = 460
-		rotorSpoolTime = 150
-		rotorTorqueCurve = 1
-		efficiency = 0.4
-		baseResourceConsumptionRate = 0.1
-		referenceConsumptionVelocity = 460
-		RESOURCE
-		{
-			name = LiquidFuel
-			rate = 0.01
-			resourceFlowMode = STAGE_STACK_FLOW_BALANCE	
-==
-		}	
-		RESOURCE
-		{
-			name = IntakeAir			
-			rate = 0.5
-		}		
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModuleResourceIntake
@@ -39269,38 +38749,7 @@ PART
 	tags = #autoLOC_8002407 //#autoLOC_8002407 = robot actuator motor LF
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL3
-		rotationMatch = 0.009
-		maxMotorOutput = 550
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		motorizedMassPerKN = 0.004
-		motorizedCostPerDriveUnit = 2
-		brakeTorque = 1650
-		rpmLimit = 460
-		rotorSpoolTime = 150
-		rotorTorqueCurve = 1
-		efficiency = 0.4
-		baseResourceConsumptionRate = 0.1	
-		referenceConsumptionVelocity = 460
-		RESOURCE
-		{
-			name = LiquidFuel
-			rate = 0.012
-			resourceFlowMode = STAGE_STACK_FLOW_BALANCE
-		}	
-		RESOURCE
-		{
-			name = IntakeAir			
-			rate = 0.6
-		}			
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModuleResourceIntake
@@ -39406,45 +38855,7 @@ PART
 	tags = #autoLOC_8320028 //#autoLOC_8320028 = robot actuator rotate servo
 
 	MODULE
-	{
-		name = ModuleRoboticRotationServo
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top,N1,N2,N3,N4
-		servoSrfMeshNames = Rotor,COL1
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -177, 177
-		softMinMaxAngles = -177, 177
-		targetAngle = 0
-		mainAxis = Y
-		maxMotorOutput = 50
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0002
-		motorizedCostPerDriveUnit = 1
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -39483,6 +38894,15 @@ PART
 		name = ModuleCargoPart
 		stackableQuantity = 3
 		packedVolume = 15
+	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 177
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
 	}
 }
 ÔªøPART
@@ -39730,46 +39150,7 @@ PART
 	tags = #autoLOC_8320037 //#autoLOC_8320037 = robot actuator motor
 
 	MODULE
-	{
-		name = ModuleRoboticServoRotor
-		servoTransformName = TopJoint
-		servoAttachNodes = top,N2_1,N2_2,N3_1,N3_2,N3_3,N4_1,N4_2,N4_3,N4_4,N6_1,N6_2,N6_3,N6_4,N6_5,N6_6,N8_1,N8_2,N8_3,N8_4,N8_5,N8_6,N8_7,N8_8
-		servoSrfMeshNames = COL1
-		rotationMatch = 0.009
-		maxMotorOutput = 400
-		mainAxis = Y
-        traverseVelocityLimits = 0, 460
-		motorizedMassPerKN = 0.004
-		motorizedCostPerDriveUnit = 4
-		brakeTorque = 1200
-		rpmLimit = 460
-		rotorSpoolTime = 150
-		rotorTorqueCurve = 1
-		maxTorque = 500
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.06
-		referenceConsumptionVelocity = 460
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		angularPositionSpring = 0.0000000001
-		angularPositionDamper = 1000
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -39880,45 +39261,7 @@ PART
 	tags = #autoLOC_8320028 //#autoLOC_8320028 = robot actuator rotate servo
 
 	MODULE
-	{
-		name = ModuleRoboticRotationServo
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top,N1,N2,N3,N4
-		servoSrfMeshNames = Rotor,COL1
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -177, 177
-		softMinMaxAngles = -177, 177
-		targetAngle = 0
-		mainAxis = Y
-		maxMotorOutput = 200
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0003
-		motorizedCostPerDriveUnit = 0.75
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -39956,6 +39299,15 @@ PART
 	{
 		name = ModuleCargoPart
 		packedVolume = 250
+	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 177
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
 	}
 }
 ÔªøPART
@@ -40029,45 +39381,7 @@ PART
 	tags = #autoLOC_8320028 //#autoLOC_8320028 = robot actuator rotate servo
 
 	MODULE
-	{
-		name = ModuleRoboticRotationServo
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top,N1,N2,N3,N4
-		servoSrfMeshNames = Rotor,COL1
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -177, 177
-		softMinMaxAngles = -177, 177
-		targetAngle = 0
-		mainAxis = Y
-		maxMotorOutput = 150
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0002
-		motorizedCostPerDriveUnit = 1
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -40105,6 +39419,15 @@ PART
 	{
 		name = ModuleCargoPart
 		packedVolume = 80
+	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 177
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
 	}
 }
 PART
@@ -40177,45 +39500,7 @@ PART
 	tags = #autoLOC_8320028 //#autoLOC_8320028 = robot actuator rotate servo
 
 	MODULE
-	{
-		name = ModuleRoboticRotationServo
-		servoTransformName = TopJoint
-		baseTransformName = BottomJoint
-		servoAttachNodes = top,N1,N2,N3,N4
-		servoSrfMeshNames = Rotor,COL1
-		traverseVelocityLimits = 1, 180
-		hardMinMaxLimits = -177, 177
-		softMinMaxAngles = -177, 177
-		targetAngle = 0
-		mainAxis = Y
-		maxMotorOutput = 1000
-		driveSpringMutliplier = 100
-		driveDampingMutliplier = 20
-		motorizedMassPerKN = 0.0004
-		motorizedCostPerDriveUnit = 0.5
-		connectedMassScale = 1
-		efficiency = 0.75
-		baseResourceConsumptionRate = 0.02
-		referenceConsumptionVelocity = 180
-		// if RESOURCE is used, negative power is simply dumped
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 1
-		}
-		// INPUT_RESOURCE is by default equivalent to RESOURCE
-		//INPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-		//OUTPUT_RESOURCE is required to reclaim energy from negative power
-		//OUTPUT_RESOURCE
-		//{
-		//	name = ElectricCharge
-		//	rate = 1
-		//}
-	}
+	
 	MODULE
 	{
 		name = ModulePartVariants
@@ -40254,6 +39539,15 @@ PART
 		name = ModuleCargoPart	
 		stackableQuantity = 1
 		packedVolume = -1
+	}
+
+	MODULE
+	{
+		name = ModuleGimbal
+		gimbalTransformName = TopJoint
+		gimbalRange = 177
+		gimbalResponseSpeed = 10
+		useGimbalResponseSpeed = true
 	}
 }
 ˇ*    hinge_01Hinge_01        -≤¡              Ä?  Ä?  Ä?  Ä?   Untagged        Hinge_01   Ä        è¶Ö
@@ -57417,14 +56711,7 @@ S LÅ È®òëºx> ©‡÷à‰Æ Óç&≤NÅ¬       ûFµVÁëó≥AI?r2©‡d8rW Áë9 Ü 
 	tags = #autoLOC_8003281 // #autoLOC_8003281 = (contr (robo (seq (anim
 	mapActionsToSymmetryParts = false
 	MODULE
-	{
-		name = ModuleRoboticController
-		RESOURCE
-		{
-			name = ElectricCharge
-			rate = 0.1
-		}
-	}
+	
 	MODULE
 	{
 		name = ModuleCargoPart
