@@ -975,7 +975,53 @@ function startUnity() {
       }).catch(function () { return 0; });
     });
   }
-  function pickDataUrl() {
+  // Same-origin chunked data. Build.data is committed as gzipped parts sitting next to
+  // the page, so the player never has to reach a second hostname that school filters
+  // block. Each part is inflated with the browser's own DecompressionStream and the
+  // pieces are handed to Unity as a single blob URL. The LFS media hosts below stay as
+  // a fallback so a missing or half-uploaded chunk set cannot brick the boot.
+  function loadChunkedData() {
+    if (typeof DecompressionStream === "undefined" || typeof Blob === "undefined") return Promise.resolve(null);
+    return fetch(buildUrl + "/data.chunks.json", { cache: "no-store" }).then(function (r) {
+      return r.ok ? r.json() : null;
+    }).then(function (meta) {
+      if (!meta || !meta.parts || !meta.parts.length) return null;
+      var buffers = new Array(meta.parts.length);
+      var done = 0;
+      function part(i) {
+        return fetch(buildUrl + "/" + meta.parts[i], { cache: "force-cache" }).then(function (res) {
+          if (!res.ok) throw new Error("chunk " + i + ": " + res.status);
+          var reader = res.body.pipeThrough(new DecompressionStream("gzip")).getReader();
+          var pieces = [], total = 0;
+          function pump() {
+            return reader.read().then(function (step) {
+              if (step.done) {
+                var out = new Uint8Array(total), at = 0;
+                for (var k = 0; k < pieces.length; k++) { out.set(pieces[k], at); at += pieces[k].length; }
+                buffers[i] = out;
+                done += 1;
+                if (loadStatus) loadStatus.textContent = "Downloading game data... " + Math.round(done * 100 / meta.parts.length) + "%";
+                return;
+              }
+              pieces.push(step.value);
+              total += step.value.length;
+              return pump();
+            });
+          }
+          return pump();
+        });
+      }
+      var jobs = [];
+      for (var i = 0; i < meta.parts.length; i++) jobs.push(part(i));
+      return Promise.all(jobs).then(function () {
+        var sum = 0;
+        for (var j = 0; j < buffers.length; j++) sum += buffers[j].length;
+        if (meta.size && sum !== meta.size) throw new Error("chunk size mismatch");
+        return URL.createObjectURL(new Blob(buffers, { type: "application/octet-stream" }));
+      });
+    }).catch(function () { return null; });
+  }
+  function probeHosts() {
     var i = 0;
     function attempt() {
       if (i >= DATA_CANDIDATES.length) return Promise.resolve(null);
@@ -983,6 +1029,9 @@ function startUnity() {
       return dataSize(url).then(function (len) { return len > 1048576 ? url : attempt(); });
     }
     return attempt();
+  }
+  function pickDataUrl() {
+    return loadChunkedData().then(function (url) { return url || probeHosts(); });
   }
   function bootError(message) {
     unityStarting = false;
@@ -1482,6 +1531,37 @@ Promise.all([dbGet("state"), dbGet("labels")]).then(function (res) {
   statusTimer = setInterval(function () { playSeconds++; }, 1000);
   refreshRepository(true);
 });
+})();
+</script>
+<script>
+/* Cheats menu key: F12 is unreachable on many keyboards, so Ctrl+Alt+C synthesises it. */
+(function () {
+  function fire(el, type) {
+    var ev;
+    try {
+      ev = new KeyboardEvent(type, { key: "F12", code: "F12", bubbles: true, cancelable: true });
+    } catch (e) {
+      ev = document.createEvent("Event");
+      ev.initEvent(type, true, true);
+    }
+    try {
+      Object.defineProperty(ev, "keyCode", { get: function () { return 123; } });
+      Object.defineProperty(ev, "which", { get: function () { return 123; } });
+      Object.defineProperty(ev, "charCode", { get: function () { return 0; } });
+    } catch (e) {}
+    try { el.dispatchEvent(ev); } catch (e) {}
+  }
+  window.addEventListener("keydown", function (e) {
+    if (!e.ctrlKey || !e.altKey || e.shiftKey) return;
+    if ((e.key || "").toLowerCase() !== "c") return;
+    e.preventDefault();
+    var t = [document.querySelector("#unityContainer canvas"), document, window];
+    for (var i = 0; i < t.length; i++) {
+      if (!t[i]) continue;
+      fire(t[i], "keydown");
+      fire(t[i], "keyup");
+    }
+  }, true);
 })();
 </script>
 </body>
