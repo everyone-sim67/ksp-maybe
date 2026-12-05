@@ -982,15 +982,23 @@ function startUnity() {
   // a fallback so a missing or half-uploaded chunk set cannot brick the boot.
   function loadChunkedData() {
     if (typeof DecompressionStream === "undefined" || typeof Blob === "undefined") return Promise.resolve(null);
-    return fetch(buildUrl + "/data.chunks.json", { cache: "no-store" }).then(function (r) {
+    var ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var signal = ctrl ? ctrl.signal : undefined;
+    var stall = null, hard = null;
+    function stopTimers() { if (stall) clearTimeout(stall); if (hard) clearTimeout(hard); stall = null; hard = null; }
+    function armStall(ms) { if (stall) clearTimeout(stall); stall = setTimeout(function () { if (ctrl) ctrl.abort(); }, ms); }
+    armStall(25000);
+    hard = setTimeout(function () { if (ctrl) ctrl.abort(); }, 240000);
+    return fetch(buildUrl + "/data.chunks.json", { cache: "no-store", signal: signal }).then(function (r) {
       return r.ok ? r.json() : null;
     }).then(function (meta) {
       if (!meta || !meta.parts || !meta.parts.length) return null;
       var buffers = new Array(meta.parts.length);
       var done = 0;
       function part(i) {
-        return fetch(buildUrl + "/" + meta.parts[i], { cache: "force-cache" }).then(function (res) {
+        return fetch(buildUrl + "/" + meta.parts[i], { cache: "force-cache", signal: signal }).then(function (res) {
           if (!res.ok) throw new Error("chunk " + i + ": " + res.status);
+          if (!res.body || !res.body.pipeThrough) throw new Error("no stream support");
           var reader = res.body.pipeThrough(new DecompressionStream("gzip")).getReader();
           var pieces = [], total = 0;
           function pump() {
@@ -1000,11 +1008,13 @@ function startUnity() {
                 for (var k = 0; k < pieces.length; k++) { out.set(pieces[k], at); at += pieces[k].length; }
                 buffers[i] = out;
                 done += 1;
+                armStall(25000);
                 if (loadStatus) loadStatus.textContent = "Downloading game data... " + Math.round(done * 100 / meta.parts.length) + "%";
                 return;
               }
               pieces.push(step.value);
               total += step.value.length;
+              armStall(25000);
               return pump();
             });
           }
@@ -1019,7 +1029,8 @@ function startUnity() {
         if (meta.size && sum !== meta.size) throw new Error("chunk size mismatch");
         return URL.createObjectURL(new Blob(buffers, { type: "application/octet-stream" }));
       });
-    }).catch(function () { return null; });
+    }).then(function (url) { stopTimers(); return url; })
+      .catch(function () { stopTimers(); return null; });
   }
   function probeHosts() {
     var i = 0;
@@ -1031,7 +1042,12 @@ function startUnity() {
     return attempt();
   }
   function pickDataUrl() {
-    return loadChunkedData().then(function (url) { return url || probeHosts(); });
+    if (loadStatus) loadStatus.textContent = "Trying fast download...";
+    return loadChunkedData().then(function (url) {
+      if (url) return url;
+      if (loadStatus) loadStatus.textContent = "Fast download unavailable, trying backup source...";
+      return probeHosts();
+    });
   }
   function bootError(message) {
     unityStarting = false;
@@ -1040,13 +1056,8 @@ function startUnity() {
     $("ckan").style.display = "flex";
     showModal("Error", String(message), [{ label: "OK", primary: true }]);
   }
-  pickDataUrl().then(function (dataUrl) {
-    if (!dataUrl) {
-      bootError("Could not find the game data file (Build/Build.data). It may still be uploading, or the Git LFS copy is missing.");
-      return;
-    }
+  function bootInstance(dataUrl, allowFallback) {
     config.dataUrl = dataUrl;
-    loadStatus.textContent = "Downloading game data...";
     var script = document.createElement("script");
     script.src = loaderUrl;
     script.onload = function () {
@@ -1059,10 +1070,37 @@ function startUnity() {
         loadBox.style.display = "none";
         unityInstance = instance;
         unityStarting = false;
-      }).catch(function (message) { bootError(message); });
+      }).catch(function (message) {
+        if (allowFallback) {
+          try { if (dataUrl.indexOf("blob:") === 0) URL.revokeObjectURL(dataUrl); } catch (e) {}
+          if (loadStatus) loadStatus.textContent = "Fast download failed, trying backup source...";
+          probeHosts().then(function (alt) {
+            if (alt) bootInstance(alt, false); else bootError(message);
+          }).catch(function () { bootError(message); });
+        } else {
+          bootError(message);
+        }
+      });
     };
-    script.onerror = function () { bootError("Could not load " + loaderUrl); };
+    script.onerror = function () {
+      if (allowFallback) {
+        try { if (dataUrl.indexOf("blob:") === 0) URL.revokeObjectURL(dataUrl); } catch (e) {}
+        if (loadStatus) loadStatus.textContent = "Fast download failed, trying backup source...";
+        probeHosts().then(function (alt) {
+          if (alt) bootInstance(alt, false); else bootError("Could not load " + loaderUrl);
+        }).catch(function () { bootError("Could not load " + loaderUrl); });
+      } else {
+        bootError("Could not load " + loaderUrl);
+      }
+    };
     document.body.appendChild(script);
+  }
+  pickDataUrl().then(function (dataUrl) {
+    if (!dataUrl) {
+      bootError("Could not find the game data file (Build/Build.data). It may still be uploading, or the Git LFS copy is missing.");
+      return;
+    }
+    bootInstance(dataUrl, true);
   }).catch(function (e) {
     bootError(e && e.message || e);
   });
